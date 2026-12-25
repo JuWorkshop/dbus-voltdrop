@@ -15,6 +15,20 @@
 > Data logs, measured resistances and criticism are welcome via Issues.
 > 
 
+> **Project status: public sharing ended**
+>
+> This repository contains the first prototype, published to collect data and
+> assess feasibility. It is not a turnkey tool and must not be used as a
+> safety device.
+>
+> Development has continued privately. A v4, based on more than 200 hours of
+> collected data, has already moved the project forward. It is not published
+> here.
+>
+> Shared data from other installations would have been appreciated to help the
+> project evolve. This version is left as is, without support or updates.
+> 
+
 
 # dbus-voltdrop: DC connection monitoring (hot-spot prevention) for Venus OS
 
