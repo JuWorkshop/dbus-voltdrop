@@ -1,3 +1,21 @@
+> ⚠️ **Early prototype: feasibility study, not a turnkey tool**
+>
+> This is a first prototype, meant to collect real-world data and find out
+> whether the approach is feasible at all. It came out of one night of thinking
+> and about 30 minutes of AI-assisted coding. That is not enough to mature the
+> idea, let alone validate it.
+>
+> - The figures below come from simulation, not from field measurements.
+> - Thresholds (5 W / 15 W, 3σ) are starting points, not validated limits.
+> - False alarms and missed faults are both possible. "OK" does not mean
+>   that a connection is safe.
+> - Do not rely on it as a safety device. It does not replace fuses, torque
+>   checks or thermal inspection.
+>
+> Data logs, measured resistances and criticism are welcome via Issues.
+> 
+
+
 # dbus-voltdrop: DC connection monitoring (hot-spot prevention) for Venus OS
 
 Venus OS service + gui-v2 plugin **VDrop** (Settings > Integrations > UI Plugins > VDrop).
